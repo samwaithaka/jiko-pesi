@@ -1,0 +1,6 @@
+{
+  "name": "Jiko Pesi",
+  "description": "High-efficiency stainless steel biomass stove designed and manufactured in Kenya. Gift clean, low-smoke cooking to your parents upcountry with countrywide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
